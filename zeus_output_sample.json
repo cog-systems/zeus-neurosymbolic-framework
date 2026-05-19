@@ -1,0 +1,375 @@
+{
+  "query": "Alzheimer disease treatment drug repurposing amyloid beta tau protein neuroinflammation clinical trial therapy FDA approved",
+  "mode": "research",
+  "results_count": 16,
+  "sources_used": [
+    "ClinicalTrials.gov",
+    "crossref",
+    "duckduckgo",
+    "semantic_scholar"
+  ],
+  "source_metrics": {
+    "papers_and_trials": 2,
+    "code_and_data": 0,
+    "web_general": 14,
+    "verified_ids": 1,
+    "total": 16,
+    "verification_rate": 0.06
+  },
+  "knowledge_chunks": [
+    {
+      "source": "semantic_scholar",
+      "title": "Current therapeutics for Alzheimer’s disease and clinical trials",
+      "content": "Alzheimer’s disease (AD) is a major type of dementia and neurodegenerative disease, characterized by memory loss and cognitive decline. Over decades, significant efforts have been dedicated to finding its cause, pathogenic mechanisms, biomarkers for early detection, and clinical trials for its treatment. Earlier approved drugs mainly ameliorated the symptoms of AD, until recent years when two drugs targeting amyloid-beta (Aβ) protein were approved to slow down the progression of the disease. Thi",
+      "relevance": 0.7000000000000001
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "title": "ClinicalTrials: 20 ensaios para 'Alzheimer disease treatment'",
+      "content": "# DADOS REAIS — ClinicalTrials.gov\nimport json, numpy as np\n\nCLINICAL_TRIALS = json.loads(r'''[\n  {\n    \"nct_id\": \"NCT04685590\",\n    \"title\": \"Senolytic Therapy to Modulate the Progression of Alzheimer's Disease (SToMP-AD) Study\",\n    \"status\": \"ACTIVE_NOT_RECRUITING\",\n    \"phase\": [\n      \"PHASE2\"\n    ],\n    \"enrollment\": 48,\n    \"enrollment_type\": \"\",\n    \"primary_outcomes\": [\n      \"Serious Adverse Events (SAEs) and Adverse Events (AEs) in treatment group as compared to placebo group\"\n    ]\n ",
+      "relevance": 0.98
+    },
+    {
+      "source": "semantic_scholar",
+      "title": "Pathological mechanisms and treatment progression of Alzheimer’s disease",
+      "content": "Alzheimer's disease (AD) represents the most prevalent neurodegenerative disorder and leading cause of dementia worldwide, with its incidence rising dramatically in aging populations. This progressive disease is neuropathologically characterized by extracellular amyloid-β (Aβ) plaques, intracellular neurofibrillary tau tangles, and chronic neuroinflammation, leading to synaptic dysfunction and neuronal loss. Despite extensive research efforts, the complex and multifactorial nature of AD pathogen",
+      "relevance": 0.7000000000000001
+    },
+    {
+      "source": "semantic_scholar",
+      "title": "Repurposing Drugs for Inhibition of Hyperphosphorylated Tau Protein in Alzheimer’s Disease: Molecular Modelling Studies",
+      "content": "Alzheimer disease (AD) is a progressive degenerative disorder of the brain resulting in the loss of higher cognitive function and is considered as the most common form of dementia. It is characterised by a triad of pathological changes in the brain and there have been many proposed approaches and research aimed at treating AD. The two hallmark substrates causing the cognitive decline in AD are the amyloid beta (Aβ) plaques deposition, and the neurofibrillary tangles of hyperphosphorylated (HP) t",
+      "relevance": 0.7000000000000001
+    },
+    {
+      "source": "semantic_scholar",
+      "title": "Unveiling the therapeutic potential of natural products in Alzheimer’s disease: insights from in vitro, in vivo, and clinical studies",
+      "content": "Alzheimer’s disease (AD) is a multifactorial neurodegenerative disorder described as progressive cognitive decline and neuronal dysfunction, affecting millions globally. While current pharmacological treatments provide symptomatic relief and modestly slow disease progression, they fail to address the underlying pathophysiology and are often accompanied by severe adverse effects. This underscores the urgent need for innovative, multi-target therapeutic strategies that can effectively step in AD’s",
+      "relevance": 0.7000000000000001
+    },
+    {
+      "source": "semantic_scholar",
+      "title": "Research progress on plant-derived natural compounds regulating the MAPK signaling pathway for the prevention and therapy of Alzheimer’s disease",
+      "content": "Alzheimer’s disease (AD) is a progressive neurodegenerative disorder. It is characterised by the following: amyloid-β (Aβ) deposition, tau hyperphosphorylation, neuroinflammation and oxidative stress. Unfortunately, there is no curative treatment available. Recently, natural products have attracted growing interest as potential therapeutic agents for AD, thanks to their multi-target actions and favourable safety profiles. This review highlights recent advances in the use of various natural compo",
+      "relevance": 0.7000000000000001
+    },
+    {
+      "source": "crossref",
+      "title": "Evidence of Clinical Efficacy and Pharmacological Mechanisms of Resveratrol in the Treatment of Alzheimer’s Disease",
+      "content": "<jats:sec>\n<jats:title>Background:</jats:title>\n<jats:p>To evaluate the efficacy and pharmacological mechanisms of resveratrol in\nAlzheimer’s disease (AD) patients.</jats:p>\n</jats:sec>\n<jats:sec>\n<jats:title>Methods:</jats:title>\n<jats:p>We conducted a thorough exploration of existing randomized controlled trials concerning\nthe treatment of Alzheimer's disease patients using resveratrol, utilizing accessible open databases.\nQuantitative variables were represented as a standardized mean differen",
+      "relevance": 0.7000000000000001
+    },
+    {
+      "source": "duckduckgo",
+      "title": "Drug Repurposing Study Shows Promise for Alzheimer's",
+      "content": "The clinical implications of this research review are substantial for the Alzheimer's disease treatment landscape. The study suggests that the multifactorial nature of AD pathophysiology—characterized by amyloid-β plaque deposition, tau hyperphosphorylation, synaptic dysfunction, neuroinflammation, and oxidative stress—requires multi ...",
+      "relevance": 0.4
+    },
+    {
+      "source": "duckduckgo",
+      "title": "Treatment for Alzheimer's may lie in the brain's own cleanup crew",
+      "content": "A new Northwestern Medicine study in human clinical-trial brains with Alzheimer's Disease found the brain's immune cells (called microglia) can not only clear toxic amyloid plaques — they also help restore a healthier brain environment.",
+      "relevance": 0.4
+    },
+    {
+      "source": "duckduckgo",
+      "title": "Repurposing drugs: promising therapeutic approach against Alzheimer's ...",
+      "content": "Various classes of repurposed drugs, such as antidiabetic, antihypertensive, antimicrobial, and anti-inflammatory, have shown potential neuroprotective effects in preclinical and clinical studies. These drugs act by combating free radicals generation, neuroinflammation, amyloid-beta aggregation, and tau hyper-phosphorylation.",
+      "relevance": 0.4
+    },
+    {
+      "source": "duckduckgo",
+      "title": "Understanding the impact of amyloid beta targeted therapies on ...",
+      "content": "The Alzheimer's Association Research Roundtable convened leaders from industry and academia, as well as patients, clinicians, and government and regulatory agency scientists to discuss the topic \"Current Understanding of AD Pathophysiology & Impact of Amyloid-beta Targeted Treatments on Biomarkers and Clinical Endpoints.\" The totality of scientific evidence (clinical trials, animal data ...",
+      "relevance": 0.4
+    },
+    {
+      "source": "duckduckgo",
+      "title": "Recent advances in Alzheimer's disease therapy: clinical trials and ...",
+      "content": "Amyloid precursor protein (APP) plays a central role in the pathophysiology of Alzheimer's disease (AD). The accumulation of beta-amyloid protein is believed to be a crucial step in the development...",
+      "relevance": 0.4
+    },
+    {
+      "source": "duckduckgo",
+      "title": "Cleveland Clinic-Led Research Supports Repurposing Sildenafil (Viagra ...",
+      "content": "New Cleveland Clinic-led research points to sildenafil (Viagra) as a potential treatment for Alzheimer's disease. The study provides evidence from computational models, insurance claims data and observations from brain cells in Alzheimer's patients. Sildenafil is the main component of drugs used to treat erectile dysfunction (Viagra) and pulmonary arterial hypertension (Revatio). \"Our ...",
+      "relevance": 0.4
+    },
+    {
+      "source": "duckduckgo",
+      "title": "Evaluation of clinical benefits of treatments for Alzheimer's disease ...",
+      "content": "The need for regulatory approval of new therapies for the treatment of Alzheimer's disease—a progressive neurodegenerative condition—has made the assessment of treatment efficacy an urgent priority for discussion and investigation in the field. In the first part of this Personal View, we summarise current views on what constitutes a clinically meaningful benefit from treatment for ...",
+      "relevance": 0.4
+    },
+    {
+      "source": "duckduckgo",
+      "title": "Repurposing drugs: promising therapeutic approach against Alzheimer's ...",
+      "content": "Alzheimer's disease (AD) is an insidious, irreversible, complex neurodegenerative disorder characterized by progressive cognitive decline and memory loss; affecting millions worldwide. Despite decades of research, no effective disease-modifying treatment exists. However, drug repurposing is a progressive step in identifying new therapeutic uses of existing drugs. It has emerged as a ...",
+      "relevance": 0.4
+    },
+    {
+      "source": "duckduckgo",
+      "title": "Alzheimer's Drug Treatments | ADDF 2024 Annual Report",
+      "content": "Drugs that mimic the effects of GLP-1 have recently been popularized for weight loss. This study, supported by the ADDF and initially presented in 2020, adds to the growing body of evidence that GLP-1 drugs are a promising pathway for the treatment and prevention of Alzheimer's.",
+      "relevance": 0.4
+    }
+  ],
+  "key_concepts": [
+    "alzheimer",
+    "disease",
+    "neurodegenerative",
+    "treatment",
+    "clinical",
+    "progressive",
+    "repurposing",
+    "amyloid",
+    "characterized",
+    "neuroinflammation"
+  ],
+  "confidence": 0.7028,
+  "execution_time": 76533.203,
+  "timestamp": "2026-05-19T03:31:41.160984",
+  "pesquisa_profunda": true,
+  "scientific_summary": {
+    "iterations": 175,
+    "hypotheses_tested": 1750,
+    "hypotheses_formed": 14,
+    "experiments_run": 63,
+    "experiments_successful": 36,
+    "validated": 0,
+    "contradicted": 705,
+    "contradictions_resolved": 0,
+    "graph_nodes": 25,
+    "graph_edges": 7154,
+    "depth": 175,
+    "confidence": 0.7028,
+    "meta_interventions": 9,
+    "final_mode": "exploration",
+    "systems_used": {
+      "code_generator": true,
+      "execution_engine": true,
+      "reality_simulator": true,
+      "causal_reasoning": true,
+      "temporal_reasoning": true,
+      "metacognition": true,
+      "value_alignment": true,
+      "niwf": true,
+      "calgary_corpus": true,
+      "sandbox": true,
+      "telemetry": true,
+      "accelerator": true,
+      "genetic_evolver": true,
+      "rl_optimizer": true,
+      "cross_domain": true
+    }
+  },
+  "experimental_results": [
+    {
+      "hypothesis": "function correlates characterised",
+      "experiments": 30,
+      "successes": 23,
+      "confidence": 0.513
+    },
+    {
+      "hypothesis": "neurodegenerative disorder leading causes dementia worldwide incidence",
+      "experiments": 6,
+      "successes": 0,
+      "confidence": 0.189
+    },
+    {
+      "hypothesis": "neurodegenerative correlates characterized",
+      "experiments": 1,
+      "successes": 0,
+      "confidence": 0.0
+    },
+    {
+      "hypothesis": "neurodegenerative correlates pharmacological",
+      "experiments": 10,
+      "successes": 7,
+      "confidence": -0.113
+    },
+    {
+      "hypothesis": "hyperphosphorylation correlates neurodegenerative",
+      "experiments": 6,
+      "successes": 0,
+      "confidence": 0.189
+    },
+    {
+      "hypothesis": "pharmacological correlates resveratrol",
+      "experiments": 10,
+      "successes": 6,
+      "confidence": -0.189
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "7619a714acc98003",
+      "statement": "treatment landscape study causes multifactorial nature pathophysiology",
+      "triple": {
+        "subject": "treatment landscape study",
+        "relation": "causes",
+        "object": "multifactorial nature pathophysiology"
+      },
+      "status": "contradicted",
+      "confidence": 0.15,
+      "experiments": 0
+    },
+    {
+      "id": "0b17e41222b7618a",
+      "statement": "research correlates association",
+      "triple": {
+        "subject": "research",
+        "relation": "correlates",
+        "object": "association"
+      },
+      "status": "contradicted",
+      "confidence": 0.15,
+      "experiments": 0
+    },
+    {
+      "id": "ca918be661fd2547",
+      "statement": "study correlates northwestern",
+      "triple": {
+        "subject": "study",
+        "relation": "correlates",
+        "object": "northwestern"
+      },
+      "status": "contradicted",
+      "confidence": 0.15,
+      "experiments": 0
+    },
+    {
+      "id": "a36e5c10c24ac821",
+      "statement": "pathophysiology correlates accumulation",
+      "triple": {
+        "subject": "pathophysiology",
+        "relation": "correlates",
+        "object": "accumulation"
+      },
+      "status": "contradicted",
+      "confidence": 0.15,
+      "experiments": 0
+    },
+    {
+      "id": "e677089c6cb95195",
+      "statement": "antihypertensive correlates neuroprotective",
+      "triple": {
+        "subject": "antihypertensive",
+        "relation": "correlates",
+        "object": "neuroprotective"
+      },
+      "status": "contradicted",
+      "confidence": 0.15,
+      "experiments": 0
+    },
+    {
+      "id": "8dce3edcfec4f740",
+      "statement": "function correlates characterised",
+      "triple": {
+        "subject": "function",
+        "relation": "correlates",
+        "object": "characterised"
+      },
+      "status": "supported",
+      "confidence": 0.513,
+      "experiments": 30
+    },
+    {
+      "id": "ee3bfff353a793f3",
+      "statement": "neurodegenerative disorder leading causes dementia worldwide incidence",
+      "triple": {
+        "subject": "neurodegenerative disorder leading",
+        "relation": "causes",
+        "object": "dementia worldwide incidence"
+      },
+      "status": "uncertain",
+      "confidence": 0.189,
+      "experiments": 6
+    },
+    {
+      "id": "7bdf46485d5761e4",
+      "statement": "neurodegenerative correlates characterized",
+      "triple": {
+        "subject": "neurodegenerative",
+        "relation": "correlates",
+        "object": "characterized"
+      },
+      "status": "contradicted",
+      "confidence": 0.0,
+      "experiments": 1
+    },
+    {
+      "id": "a2b59467ace30c90",
+      "statement": "neurodegenerative correlates pharmacological",
+      "triple": {
+        "subject": "neurodegenerative",
+        "relation": "correlates",
+        "object": "pharmacological"
+      },
+      "status": "supported",
+      "confidence": -0.113,
+      "experiments": 10
+    },
+    {
+      "id": "4c2d6e202602c45f",
+      "statement": "hyperphosphorylation correlates neurodegenerative",
+      "triple": {
+        "subject": "hyperphosphorylation",
+        "relation": "correlates",
+        "object": "neurodegenerative"
+      },
+      "status": "uncertain",
+      "confidence": 0.189,
+      "experiments": 6
+    },
+    {
+      "id": "9e470b64fc866497",
+      "statement": "pharmacological correlates resveratrol",
+      "triple": {
+        "subject": "pharmacological",
+        "relation": "correlates",
+        "object": "resveratrol"
+      },
+      "status": "supported",
+      "confidence": -0.189,
+      "experiments": 10
+    },
+    {
+      "id": "e5059723c8c355a8",
+      "statement": "research correlates evidence",
+      "triple": {
+        "subject": "research",
+        "relation": "correlates",
+        "object": "evidence"
+      },
+      "status": "contradicted",
+      "confidence": 0.0,
+      "experiments": 0
+    },
+    {
+      "id": "4c73d3596c18486e",
+      "statement": "evidence correlates study",
+      "triple": {
+        "subject": "evidence",
+        "relation": "correlates",
+        "object": "study"
+      },
+      "status": "contradicted",
+      "confidence": 0.0,
+      "experiments": 0
+    },
+    {
+      "id": "a25ec0fe9dc781fc",
+      "statement": "neurodegenerative correlates progressive",
+      "triple": {
+        "subject": "neurodegenerative",
+        "relation": "correlates",
+        "object": "progressive"
+      },
+      "status": "contradicted",
+      "confidence": 0.0,
+      "experiments": 0
+    }
+  ],
+  "hypotheses_tested": 1750
+}
